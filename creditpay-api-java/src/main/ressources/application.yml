@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/creditpay
+    username: moulH@noute
+    password: h@noute
+  jpa:
+    hibernate:
+      ddl-auto: update   # pour dev ; en prod -> validate
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+
+# OIDC Resource Server
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://YOUR_ISSUER_DOMAIN/   # ex. Auth0, Keycloak
